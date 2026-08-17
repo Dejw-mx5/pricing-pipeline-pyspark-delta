@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Spark local data (generated, not source code)
+data/landing/
+lake/
+
+# secrets
+.env
+*.env
+
+# misc
+.DS_Store
